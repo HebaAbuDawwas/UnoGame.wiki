@@ -47,8 +47,8 @@ Uno is a card game that is typically played by at 2-10 players, and contains 108
 > * _**Factory Design Pattern :**_
 >
 > for initializing new cards in different types in UnoCardSet I have used Factory Design pattern \
+> like this : 
 >
-> like this : \
 > ![UnoCardSet initializing](https://drive.google.com/uc?export=view&id=1qu_lW7MlIRwK_vVwt6sS5FjOFzsI-kAw) \
 
 ## Effective Java items I focused on:
@@ -65,11 +65,6 @@ I did Avoid using unnecessary object, all object I have used it meant to be ther
 
 > * **Item 8 : "Prefer interfaces to abstract classes"**  \
 I have preferred using interfaces instead of abstract classes in my code except for classes that I had to use abstract in because I have variables I did not wanted it to be final.
-
-
-
-> * **Item 9 : "Prefer try-with-resources to try-finally"**  \
-I have used try-with-resources for to close Scanner instead of try-finally.
 
 
 > * **Item 12 : "Always override toString"**  \
